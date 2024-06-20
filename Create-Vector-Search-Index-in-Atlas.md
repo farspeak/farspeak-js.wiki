@@ -48,4 +48,14 @@ Finally, click on Create Search Index on the next page and wait for index to be 
 
 That's it! You're now ready to make RAG apps with Farspeak using your own database.
 
+NB: If you have problems connecting to your database, make sure it's accessible from anywhere:
+
+Go to "Network Access" in the sidebar and click on "Add IP Address":
+
+<img width="1401" alt="image" src="https://github.com/farspeak/farspeak-js/assets/170480/32b6dbc2-7cfb-4952-bd47-b6ab51e3caff">
+
+And then select to add access from anywhere and save the settings.
+
+
+
 
