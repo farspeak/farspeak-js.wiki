@@ -15,7 +15,7 @@ Select JSON Editor and click next:
 
 
 1. Select your `entities` collection you created before in your database.
-1. Enter your vector name. This name will be in your .env file or any environment variable called `FARSPEAK_VECTOR_INDEX`.
+1. Enter your vector name. Please pass this name as an argument to the Farspeak instance as `vectorIndexName`.
 1. Copy and paste the JSON definition from below.
 
 <img width="983" alt="image" src="https://github.com/farspeak/farspeak-js/assets/170480/d7443ef6-92ff-456d-a3b0-46718c040ae7">
